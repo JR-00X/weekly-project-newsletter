@@ -1,0 +1,15 @@
+{
+  "title": "Project roadmap",
+  "project_start": "2026-01-01",
+  "project_end": "2026-12-31",
+  "milestones": [
+    {"label": "Approval",     "date": "2026-01-01", "status": "done"},
+    {"label": "Team hired",   "date": "2026-02-15", "status": "done"},
+    {"label": "Tooling",      "date": "2026-03-10", "status": "wip"},
+    {"label": "Kickoff",      "date": "2026-03-24", "status": "upcoming"},
+    {"label": "Demo 1",       "date": "2026-05-15", "status": "upcoming"},
+    {"label": "Mid review",   "date": "2026-07-01", "status": "upcoming"},
+    {"label": "Demo 2",       "date": "2026-09-15", "status": "upcoming"},
+    {"label": "Final review", "date": "2026-12-15", "status": "upcoming"}
+  ]
+}

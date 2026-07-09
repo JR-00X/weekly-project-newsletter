@@ -1,0 +1,15 @@
+{
+  "title": "Project Northwind roadmap",
+  "project_start": "2026-03-02",
+  "project_end": "2026-09-18",
+  "milestones": [
+    {"label": "Approval",     "date": "2026-03-02", "status": "done"},
+    {"label": "Team hired",   "date": "2026-04-10", "status": "done"},
+    {"label": "Tooling",      "date": "2026-05-06", "status": "done"},
+    {"label": "Kickoff",      "date": "2026-05-18", "status": "upcoming"},
+    {"label": "Demo 1",       "date": "2026-06-26", "status": "upcoming"},
+    {"label": "Mid review",   "date": "2026-07-31", "status": "upcoming"},
+    {"label": "Beta",         "date": "2026-08-28", "status": "upcoming"},
+    {"label": "Final review", "date": "2026-09-18", "status": "upcoming"}
+  ]
+}
